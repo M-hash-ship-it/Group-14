@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloodLink - Hospital Blood Donor System</title>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <!--Navigation menu--> 
+   <header> 
+    <nav class="navbar">
+     <a href="#home" class="logo">
+        <span class="logo-icon"><span class="logo-letter">B</span></span>
+        <span class="logo-name">
+        <span class="logo-red">Blood</span>Link
+        </span>
+    </a>
+     
+<!--Nav-Link-->
+<ul class="nav-links">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#blood-types"> Blood Types</a></li>
+    <li><a href="#why-donate">Why Donate</a></li>
+</ul>
+<!--Nav Buttons-->
+<div class="nav-buttons">
+    <a href="donorLogin.html " class="btn btn-outline">Login</a>
+    <a href="donorRegister.html" class="btn btn-primary"> Register</a>
+</div>
+    </nav>
+   </header>
+   <!--Hero Section-->
+   <section id="home" class="hero">
+   
+     <div class="heroContent">
+        <div class="heroBadge">
+            <span class="dot">.</span>
+            Hospital Blood Donor System
+        </div>
+          <h1>Every drop of blood <br>
+          <span>is a <em>saved life</em></span>
+         </h1>
+         <p>
+         Register as a donor, get notified when your blood is needed, book your appointment and donate
+         </p>
+        <div class="heroAction">
+         <a href="donorRegister.html" class="btn btn-primary"> Register as donor</a>
+         <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+     </div>
+
+      
+    </div>
+    <div class="hero-image"> 
+        <img src="image/heroimage.jpeg" alt="">       
+    </div>
+  </section>
+
+
+<!--Quick Statistic-->
+<section class="stats-bar">
+    <div class="stats-bar-item">
+        <span class="stats-number">500+</span>
+        <span class="stats-label">Registered Donors</span>
+    </div>
+
+    <div class="stats-bar-item">
+        <span class="stats-number">240+</span>
+        <span class="stats-label">Lives saved</span>
+    </div>
+
+    <div class="stats-bar-item">
+        <span class="stats-number">300+</span>
+        <span class="stats-label">Total Donation</span>
+    </div>
+
+    <div class="stats-bar-item">
+        <span class="stats-number">8</span>
+        <span class="stats-label">Blood Types Covered</span>
+    </div>
+
+
+</section>
+
+<!--How it works-->
+<section id="how-it-works" class="how-it-works">
+    <div class="sectionHeader">
+      <p class="sectionTag"> How It Works</p>
+      <h2>Simple. Fast. Life-saving</h2>
+      <p class="sectionSub">From registration to donation in 3 easy steps.</p>
+    </div>
+    <div class="stepsGrid">
+      <div class="stepCard">
+      <div class="stepNum"> 01</div>
+      <div class="stepIcon">📝</div>
+      <h3>Register as donor</h3>
+      <p>Sign up with your name, blood type, date of birth, phone number, and location. Takes less than 3 minutes.</p>
+      </div>
+
+      <div class="stepCard"> 
+      <div class="stepNum"> 02</div>
+      <div class="stepIcon">🔔</div>
+      <h3>Get Notified</h3>
+      <p>When the hospital post a request matching your blood type, you receive a real-time notification on your dashboard.</p>
+      </div>
+
+      <div class="stepCard"> 
+      <div class="stepNum"> 03</div>
+      <div class="stepIcon">📅</div>
+      <h3>Book Your Appointment</h3>
+      <p>Pick a date and time that works for you.
+        Your slot is confirmed at the hospital.
+        Show up, donate, and save a life.
+        <hr>
+      </p>
+      </div>
+    </div>
+</section>
+<section id="blood-types" class="blood-types">
+<div class="sectionHeader" >
+<p class="sectionTag">Blood Type Guide</p>
+<h2> Which type can you donate to?</h2>
+<p>Understanding compatibility is a key to faster matching and saving life</p>
+</div>
+
+<table class="blood-type-table" border="1" >
+    <thead>rt
+        <tr>
+            <th> Blood Types</th>
+            <th>Donate To</th>
+            <th>Receive From</th>
+        </tr>
+        <tbody>
+            <tr>
+                <td class="bt-cell">A+</td>
+                <td>A+, AB+</td>
+                <td>A+, A-, O+, O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">A-</td>
+                <td>A+, A-, AB+, AB-</td>
+                <td>A-,O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">B+</td>
+                <td>B+, AB+</td>
+                <td>B+, B-, O+, O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">B-</td>
+                <td> B+, B-, AB+, AB-</td>
+                <td> B-, O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">O+</td>
+                <td>A+, B+, O+, AB+</td>
+                <td>O+, O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">O-</td>
+                <td>All blood types(Universal Donor)</td>
+                <td>O-</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">AB+</td>
+                <td>AB+</td>
+                <td>All blood types(Universal Receipient)</td>
+            </tr>
+            <tr>
+                <td class="bt-cell">AB-</td>
+                <td>AB+, AB-</td>
+                <td>A-, B-, O-, AB-</td>
+            </tr>
+        </tbody>
+    </thead>
+</table>
+</section>
+<!--Why Donate-->
+<section id="why-donate" class="why-donate">
+<div class="sectionHeader">
+    <p class="sectionTag">Why Donate</p>
+    <h2>Your blood. Someone's life</h2>
+    <p class="sectionSub">Blood cannot be manufactured. Only yoy can provide it.</p>
+</div>
+
+<div class="reason-grid">
+    <div class="reason-card">
+    <div class="reason_icon"></div>
+    <h3>One donation saves up to 3 lives</h3>
+    <p>Each donation is separated into red cells, platelet, and plasma - helping up to 3 patients.</p>
+    </div>
+
+    <div class="reason-card">
+    <div class="reason_icon"></div>
+    <h3>Blood has a short shelf life</h3>
+    <p>Blood cells last only 42 days. Regular donors keep the supply consistent.</p>
+    </div>
+
+    <div class="reason-card">
+    <div class="reason_icon"></div>
+    <h3>Hospital need it daily</h3>
+    <p>Surgeries, accident, and childbirth all require blood. The need never stops.</p>
+    </div>
+</div>
+</section>
+
+<!--Call to action-->
+<section class="cta-banner">
+    <h2>Ready to save a life?</h2>
+    <p>Join thousand of donors already registered on BloodLink.<br> Your blood type could be exactly what someone need right now.</p>
+
+    <div class="cta-action">
+<a href="donorRegister.html" class="btn btn-primary">Register as Donor</a>
+<p>Already registered?
+<a href="donorLogin.html" > Login</a>
+</p>
+    </div>
+</section>
+
+<!--Footer-->
+
+  
+</body>
+</html>
